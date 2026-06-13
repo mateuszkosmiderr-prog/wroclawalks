@@ -115,7 +115,7 @@ export function HeroSection() {
       >
         <div className="max-w-7xl mx-auto px-8 lg:px-16 py-5 grid grid-cols-2 md:grid-cols-3 gap-6">
           {[
-            { value: "2 hrs", label: "Duration" },
+            { value: "3 hrs", label: "Duration" },
             { value: "English", label: "Language" },
             { value: "Max 8", label: "Group Size" },
           ].map(({ value, label }) => (
